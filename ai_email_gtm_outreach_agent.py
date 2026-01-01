@@ -216,7 +216,7 @@ def main() -> None:
     st.info(
         "GTM teams often need to reach out for demos and discovery calls, but manual research and personalization is slow. "
         "This app uses GPT-5 with a multi-agent workflow to find target companies, identify contacts, research genuine insights (website + Reddit), "
-        "and generate tailored outreach emails in your chosen style."
+        "and generate tailored outreach emails in your chosen style. To use this agent first you need to configure the api keys because we don't have free tokens left ! cheeeezzz ;)"
     )
     col1, col2 = st.columns(2)
     with col1:
